@@ -1,0 +1,327 @@
+{
+  "ingredientRules": [
+    {
+      "canonical": "Invert Sugar",
+      "conditionRisks": {
+        "t2d": {
+          "riskLevel": "high",
+          "reasons": ["Invert sugar consists of free glucose and fructose resulting in acute postprandial glycemic surge."],
+          "source": "ICMR Guidelines for Management of Type 2 Diabetes"
+        },
+        "prediabetes": {
+          "riskLevel": "moderate",
+          "reasons": ["Rapid absorption of unbound glucose and fructose stresses beta cell function."],
+          "source": "ADA Standards of Care in Diabetes"
+        },
+        "fatty_liver": {
+          "riskLevel": "high",
+          "reasons": ["Unbound free fructose contributes directly to hepatic lipogenesis."],
+          "source": "AASLD Practice Guidance on MASLD"
+        }
+      }
+    },
+    {
+      "canonical": "Sugar",
+      "conditionRisks": {
+        "t2d": {
+          "riskLevel": "high",
+          "reasons": ["Refined sucrose has a high glycemic index that triggers acute postprandial glucose surges and elevates HbA1c."],
+          "source": "American Diabetes Association (ADA) Standards of Medical Care in Diabetes (2024)"
+        },
+        "prediabetes": {
+          "riskLevel": "moderate",
+          "reasons": ["Rapidly absorbed simple sugars stress pancreatic beta cells and exacerbate insulin resistance."],
+          "source": "ADA Standards of Care: Prevention or Delay of Type 2 Diabetes (2024)"
+        },
+        "fatty_liver": {
+          "riskLevel": "high",
+          "reasons": ["Excess dietary simple sugars promote hepatic de novo lipogenesis, contributing to steatosis."],
+          "source": "AASLD Practice Guidance on NAFLD / MASLD (2023)"
+        }
+      }
+    },
+    {
+      "canonical": "High Fructose Corn Syrup",
+      "conditionRisks": {
+        "t2d": {
+          "riskLevel": "high",
+          "reasons": ["Concentrated free fructose induces hepatic insulin resistance and impairs glycemic control."],
+          "source": "ADA Nutritional Recommendations for Diabetes Management"
+        },
+        "prediabetes": {
+          "riskLevel": "high",
+          "reasons": ["High fructose intake stimulates visceral adiposity and worsens systemic insulin sensitivity."],
+          "source": "Endocrine Society Clinical Practice Guidelines on Diabetes Risk"
+        },
+        "fatty_liver": {
+          "riskLevel": "high",
+          "reasons": ["Fructose bypasses phosphofructokinase regulation directly in the liver, accelerating hepatic triglyceride accumulation."],
+          "source": "EASL-EASD-EASO Clinical Practice Guidelines on NAFLD"
+        }
+      }
+    },
+    {
+      "canonical": "Maltodextrin",
+      "conditionRisks": {
+        "t2d": {
+          "riskLevel": "high",
+          "reasons": ["Maltodextrin has a glycemic index (GI 85-110) higher than table sugar, causing rapid blood glucose spikes."],
+          "source": "International Glycemic Index and Glycemic Load Tables, University of Sydney"
+        },
+        "prediabetes": {
+          "riskLevel": "moderate",
+          "reasons": ["Very high glycemic response triggers hyperinsulinemia and postprandial glycemia."],
+          "source": "Diabetes Care Consensus Report on Glycemic Impact"
+        }
+      }
+    },
+    {
+      "canonical": "Jaggery",
+      "conditionRisks": {
+        "t2d": {
+          "riskLevel": "high",
+          "reasons": ["Jaggery consists of 65-85% sucrose and causes blood glucose spikes comparable to refined sugar."],
+          "source": "ICMR-NIN Dietary Guidelines for Indians (2024)"
+        },
+        "prediabetes": {
+          "riskLevel": "moderate",
+          "reasons": ["High sucrose and glucose content presents a substantial glycemic load for individuals with impaired glucose tolerance."],
+          "source": "ICMR Guidelines for Management of Type 2 Diabetes"
+        }
+      }
+    },
+    {
+      "canonical": "Salt",
+      "conditionRisks": {
+        "htn": {
+          "riskLevel": "high",
+          "reasons": ["Excess sodium causes intravascular fluid retention, directly increasing systolic and diastolic blood pressure."],
+          "source": "AHA/ACC Guideline for Prevention, Detection, and Management of High Blood Pressure"
+        },
+        "ckd": {
+          "riskLevel": "high",
+          "reasons": ["Impaired renal sodium excretion leads to volume overload, intraglomerular hypertension, and accelerated progression of chronic kidney disease."],
+          "source": "KDIGO 2024 Clinical Practice Guideline for the Management of CKD"
+        }
+      }
+    },
+    {
+      "canonical": "Sodium Bicarbonate",
+      "conditionRisks": {
+        "htn": {
+          "riskLevel": "moderate",
+          "reasons": ["Food additive providing a hidden source of systemic dietary sodium that elevates blood pressure."],
+          "source": "World Health Organization (WHO) Guideline: Sodium Intake for Adults and Children"
+        },
+        "ckd": {
+          "riskLevel": "moderate",
+          "reasons": ["Supplemental sodium load taxes failing nephrons and requires tight electrolyte monitoring."],
+          "source": "KDIGO Clinical Practice Guideline for Nutrition in CKD"
+        }
+      }
+    },
+    {
+      "canonical": "Monosodium Glutamate",
+      "conditionRisks": {
+        "htn": {
+          "riskLevel": "moderate",
+          "reasons": ["Flavor enhancer containing ~12% sodium by weight, contributing to overall dietary sodium burden."],
+          "source": "European Society of Cardiology / ESH Hypertension Guidelines"
+        },
+        "ckd": {
+          "riskLevel": "moderate",
+          "reasons": ["Contributes to cumulative daily sodium intake in sodium-restricted renal patients."],
+          "source": "KDIGO 2024 Clinical Practice Guideline for CKD"
+        }
+      }
+    },
+    {
+      "canonical": "Palmolein Oil",
+      "conditionRisks": {
+        "cholesterol": {
+          "riskLevel": "high",
+          "reasons": ["Refined palmolein contains ~45-50% palmitic saturated fatty acid, which upregulates hepatic LDL receptor degradation and elevates serum LDL cholesterol."],
+          "source": "ACC/AHA Guideline on the Management of Blood Cholesterol"
+        },
+        "fatty_liver": {
+          "riskLevel": "moderate",
+          "reasons": ["High intake of saturated palmitic acid promotes hepatocyte lipotoxicity and oxidative stress in fatty liver."],
+          "source": "AASLD Practice Guidance on MASLD"
+        }
+      }
+    },
+    {
+      "canonical": "Hydrogenated Vegetable Oil",
+      "conditionRisks": {
+        "cholesterol": {
+          "riskLevel": "high",
+          "reasons": ["Partially hydrogenated fats contain industrial trans-fatty acids that raise LDL-C and lower cardioprotective HDL-C."],
+          "source": "WHO Guidelines on Saturated and Trans-Fatty Acids for Adults and Children"
+        },
+        "htn": {
+          "riskLevel": "moderate",
+          "reasons": ["Industrial trans-fats trigger systemic endothelial dysfunction and vascular stiffness."],
+          "source": "AHA Diet and Lifestyle Recommendations"
+        },
+        "fatty_liver": {
+          "riskLevel": "high",
+          "reasons": ["Trans fatty acids induce hepatic endoplasmic reticulum stress and exacerbate steatohepatitis."],
+          "source": "EASL Guidelines on Management of Fatty Liver"
+        }
+      }
+    },
+    {
+      "canonical": "Wheat Flour",
+      "conditionRisks": {
+        "celiac": {
+          "riskLevel": "high",
+          "reasons": ["Contains gliadin and gluten proteins that trigger an autoimmune enteropathy causing intestinal villous atrophy."],
+          "source": "American College of Gastroenterology (ACG) Clinical Guidelines: Diagnosis and Management of Celiac Disease"
+        },
+        "t2d": {
+          "riskLevel": "low",
+          "reasons": ["Refined wheat flour (maida) has high carbohydrate density and reduced fiber, moderately impacting glycemic load."],
+          "source": "ICMR-NIN Dietary Guidelines for Indians (2024)"
+        }
+      }
+    },
+    {
+      "canonical": "Barley",
+      "conditionRisks": {
+        "celiac": {
+          "riskLevel": "high",
+          "reasons": ["Barley hordein is a prolamin protein that triggers mucosal immune response and enteropathy in celiac disease."],
+          "source": "ACG Clinical Guidelines: Celiac Disease"
+        }
+      }
+    },
+    {
+      "canonical": "Citric Acid",
+      "conditionRisks": {
+        "gerd": {
+          "riskLevel": "moderate",
+          "reasons": ["Dietary acidulants lower gastric pH and can directly irritate inflamed esophageal mucosa, provoking reflux episodes."],
+          "source": "ACG Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease"
+        }
+      }
+    },
+    {
+      "canonical": "Potassium Chloride",
+      "conditionRisks": {
+        "ckd": {
+          "riskLevel": "high",
+          "reasons": ["Potassium salt substitutes can trigger life-threatening hyperkalemia in patients with reduced glomerular filtration rate."],
+          "source": "KDIGO 2024 Clinical Practice Guideline for the Management of CKD"
+        }
+      }
+    }
+  ],
+  "allergenRules": [
+    {
+      "allergyId": "peanuts",
+      "canonicalIngredients": ["Peanuts"],
+      "riskLevel": "high",
+      "reason": "Contains peanut proteins, a critical trigger for immediate IgE-mediated anaphylaxis.",
+      "source": "NIAID Guidelines for the Diagnosis and Management of Food Allergy in the United States"
+    },
+    {
+      "allergyId": "tree_nuts",
+      "canonicalIngredients": ["Tree Nuts"],
+      "riskLevel": "high",
+      "reason": "Contains tree nut proteins or cross-contact traces, a severe trigger for anaphylactic reaction.",
+      "source": "EAACI Guidelines on Food Allergy and Anaphylaxis"
+    },
+    {
+      "allergyId": "dairy",
+      "canonicalIngredients": ["Milk Solids"],
+      "riskLevel": "high",
+      "reason": "Contains cow milk proteins (casein/whey) and lactose, triggering allergic reaction or severe malabsorption.",
+      "source": "World Allergy Organization (WAO) Diagnosis and Rationale for Action against Cow's Milk Allergy (DRACMA)"
+    },
+    {
+      "allergyId": "gluten",
+      "canonicalIngredients": ["Wheat Flour", "Barley"],
+      "riskLevel": "high",
+      "reason": "Contains gluten proteins causing acute adverse symptoms in gluten-sensitive or wheat-allergic individuals.",
+      "source": "BSG Guidelines on Diagnosis and Management of Celiac Disease"
+    },
+    {
+      "allergyId": "soy",
+      "canonicalIngredients": ["Soy Lecithin"],
+      "riskLevel": "moderate",
+      "reason": "Soy-derived ingredient that can provoke allergic manifestations in highly sensitized soy-allergic patients.",
+      "source": "FDA Food Allergen Labeling and Consumer Protection Act (FALCPA)"
+    },
+    {
+      "allergyId": "sulphites",
+      "canonicalIngredients": ["Sulphites"],
+      "riskLevel": "high",
+      "reason": "Inorganic sulphite preservatives known to induce acute bronchospasm, urticaria, and anaphylactoid reactions.",
+      "source": "FDA CFR Title 21: Food Additives and Sulphiting Agents"
+    }
+  ],
+  "dietaryRules": [
+    {
+      "restrictionId": "pure_veg",
+      "flaggedCanonicals": ["Gelatin"],
+      "reason": "Non-vegetarian ingredient conflicting with strict vegetarian diet.",
+      "source": "FSSAI Food Safety and Standards (Packaging and Labelling) Regulations"
+    },
+    {
+      "restrictionId": "vegan",
+      "flaggedCanonicals": ["Milk Solids"],
+      "reason": "Contains dairy or animal-derived ingredients conflicting with vegan requirements.",
+      "source": "The Vegan Society Certification Standards"
+    },
+    {
+      "restrictionId": "low_sodium",
+      "flaggedCanonicals": ["Salt", "Monosodium Glutamate"],
+      "reason": "High-sodium compound conflicting with cardio-renal dietary restrictions.",
+      "source": "AHA Dietary Guidelines for Sodium Restriction"
+    },
+    {
+      "restrictionId": "low_sugar",
+      "flaggedCanonicals": ["Sugar", "High Fructose Corn Syrup", "Jaggery"],
+      "reason": "Added caloric sweetener conflicting with low-sugar / low-glycemic dietary restriction.",
+      "source": "WHO Guideline: Sugars intake for adults and children"
+    }
+  ],
+  "nutritionGuardrailRules": [
+    {
+      "nutrient": "sodium",
+      "unit": "mg",
+      "applicableConditions": ["htn", "ckd"],
+      "applicableDietaryRestrictions": ["low_sodium"],
+      "servingThresholdMax": 350,
+      "per100ThresholdMax": 600,
+      "severity": "high",
+      "label": "High Sodium Load",
+      "reason": "Exceeds clinical sodium thresholds, risking acute fluid retention and blood pressure surges.",
+      "source": "AHA / WHO Recommended Dietary Sodium Upper Intake Limits"
+    },
+    {
+      "nutrient": "sugar",
+      "unit": "g",
+      "applicableConditions": ["t2d", "prediabetes", "fatty_liver"],
+      "applicableDietaryRestrictions": ["low_sugar"],
+      "servingThresholdMax": 8,
+      "per100ThresholdMax": 15,
+      "severity": "high",
+      "label": "High Free Sugar Content",
+      "reason": "Exceeds metabolic sugar limits, contributing to sharp blood glucose surges and hepatic lipogenesis.",
+      "source": "WHO Guideline on Free Sugars & ADA Nutritional Recommendations"
+    },
+    {
+      "nutrient": "fat",
+      "unit": "g",
+      "applicableConditions": ["cholesterol", "fatty_liver"],
+      "applicableDietaryRestrictions": [],
+      "servingThresholdMax": 10,
+      "per100ThresholdMax": 20,
+      "severity": "moderate",
+      "label": "Elevated Total Fat",
+      "reason": "Exceeds cardiovascular fat thresholds per serving, contributing to elevated lipid intake.",
+      "source": "National Lipid Association Guidelines"
+    }
+  ]
+}

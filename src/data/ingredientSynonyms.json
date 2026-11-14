@@ -1,0 +1,192 @@
+[
+  {
+    "canonical": "Invert Sugar",
+    "synonyms": ["invert sugar", "invert sugar syrup", "invert syrup"],
+    "translations": {
+      "en": ["invert sugar", "invert syrup"],
+      "hi": ["गुड़ सत्त"],
+      "ar": ["سكر محول"]
+    },
+    "category": "sweetener"
+  },
+  {
+    "canonical": "Sugar",
+    "synonyms": ["sugar", "sucrose", "table sugar", "cane sugar", "beet sugar", "refined sugar", "white sugar"],
+    "translations": {
+      "en": ["sugar", "sucrose", "cane sugar"],
+      "hi": ["चीनी", "शक्कर"],
+      "ar": ["سكر", "سكروز", "سكر القصب"]
+    },
+    "category": "sweetener"
+  },
+  {
+    "canonical": "High Fructose Corn Syrup",
+    "synonyms": ["high fructose corn syrup", "hfcs", "corn syrup", "glucose-fructose syrup", "isoglucose"],
+    "translations": {
+      "en": ["high fructose corn syrup", "corn syrup", "glucose syrup"],
+      "hi": ["उच्च फ्रुक्टोज मकई सिरप", "कॉर्न सिरप", "ग्लूकोज सिरप"],
+      "ar": ["شراب الذرة عالي الفركتوز", "شراب الذرة", "شراب الجلوكوز"]
+    },
+    "category": "sweetener"
+  },
+  {
+    "canonical": "Maltodextrin",
+    "synonyms": ["maltodextrin", "malto-dextrin"],
+    "translations": {
+      "en": ["maltodextrin"],
+      "hi": ["माल्टोडेक्सट्रिन"],
+      "ar": ["مالتوديكسترين"]
+    },
+    "category": "carbohydrate"
+  },
+  {
+    "canonical": "Jaggery",
+    "synonyms": ["jaggery", "gur", "gud"],
+    "translations": {
+      "en": ["jaggery", "cane jaggery"],
+      "hi": ["गुड़", "गुड़"],
+      "ar": ["جاجري", "سكر غير مكرر"]
+    },
+    "category": "sweetener"
+  },
+  {
+    "canonical": "Salt",
+    "synonyms": ["salt", "table salt", "sodium chloride", "iodized salt", "rock salt", "black salt", "sendha namak", "kala namak"],
+    "translations": {
+      "en": ["salt", "sodium chloride", "edible salt"],
+      "hi": ["नमक", "सेंधा नमक", "काला नमक", "साधारण नमक"],
+      "ar": ["ملح", "كلوريد الصوديوم", "ملح الطعام"]
+    },
+    "category": "seasoning"
+  },
+  {
+    "canonical": "Sodium Bicarbonate",
+    "synonyms": ["sodium bicarbonate", "baking soda", "ins 500(ii)", "ins 500ii", "ins 500", "e500", "e500(ii)", "sodium hydrogen carbonate"],
+    "translations": {
+      "en": ["sodium bicarbonate", "baking soda", "ins 500ii"],
+      "hi": ["बेकिंग सोडा", "सोडियम बाइकार्बोनेट", "मीठा सोडा"],
+      "ar": ["بيكربونات الصوديوم", "صودا الخبز"]
+    },
+    "category": "additive"
+  },
+  {
+    "canonical": "Monosodium Glutamate",
+    "synonyms": ["monosodium glutamate", "msg", "ins 621", "e621", "ajinomoto", "sodium glutamate"],
+    "translations": {
+      "en": ["monosodium glutamate", "msg", "ins 621"],
+      "hi": ["अजीनोमोटो", "मोनोसोडियम ग्लूटामेट"],
+      "ar": ["غلوتامات أحادية الصوديوم", "ملح صيني"]
+    },
+    "category": "additive"
+  },
+  {
+    "canonical": "Palmolein Oil",
+    "synonyms": ["palmolein", "palmolein oil", "palm olein", "palm oil", "refined palm oil", "fractionated palm oil"],
+    "translations": {
+      "en": ["palmolein oil", "palm olein", "refined palmolein"],
+      "hi": ["पामोलीन तेल", "पाम तेल", "ताड़ का तेल"],
+      "ar": ["زيت النخيل", "أولين النخيل", "زيت بالدولين"]
+    },
+    "category": "fat_oil"
+  },
+  {
+    "canonical": "Hydrogenated Vegetable Oil",
+    "synonyms": ["hydrogenated vegetable oil", "partially hydrogenated vegetable oil", "vanaspati", "dalda", "trans fat", "shortening"],
+    "translations": {
+      "en": ["hydrogenated vegetable oil", "shortening", "vanaspati ghee"],
+      "hi": ["वनस्पति घी", "हाइड्रोजनीकृत वनस्पति तेल", "डालडा"],
+      "ar": ["زيت نباتي مهدرج", "سمن نباتي"]
+    },
+    "category": "fat_oil"
+  },
+  {
+    "canonical": "Wheat Flour",
+    "synonyms": ["wheat flour", "refined wheat flour", "maida", "atta", "whole wheat flour", "durum wheat", "semolina", "sooji", "suji"],
+    "translations": {
+      "en": ["wheat flour", "refined wheat flour", "semolina"],
+      "hi": ["गेहूं का आटा", "मैदा", "आटा", "सूजी"],
+      "ar": ["دقيق القمح", "طحين أبيض", "سميد"]
+    },
+    "category": "grain"
+  },
+  {
+    "canonical": "Barley",
+    "synonyms": ["barley", "barley malt", "malt extract", "malted barley"],
+    "translations": {
+      "en": ["barley", "malted barley", "barley flour"],
+      "hi": ["जौ", "जौ का आटा", "माल्ट"],
+      "ar": ["شعير", "دقيق الشعير", "مالت"]
+    },
+    "category": "grain"
+  },
+  {
+    "canonical": "Peanuts",
+    "synonyms": ["peanuts", "peanut", "groundnut", "groundnuts", "peanut oil", "groundnut oil", "peanut flour"],
+    "translations": {
+      "en": ["peanut", "peanuts", "groundnut"],
+      "hi": ["मूंगफली", "मूँगफली का तेल"],
+      "ar": ["فول سوداني", "فستق سوداني"]
+    },
+    "category": "allergen_nut"
+  },
+  {
+    "canonical": "Tree Nuts",
+    "synonyms": ["tree nuts", "almond", "almonds", "cashew", "cashews", "walnut", "walnuts", "pistachio", "pistachios", "hazelnut", "hazelnuts", "tree nut traces"],
+    "translations": {
+      "en": ["tree nuts", "almonds", "cashews", "walnuts"],
+      "hi": ["काजू", "बादाम", "अखरोट", "पिस्ता", "नट्स अंश"],
+      "ar": ["مكسرات شجرية", "لوز", "كاجو", "جوز"]
+    },
+    "category": "allergen_nut"
+  },
+  {
+    "canonical": "Milk Solids",
+    "synonyms": ["milk solids", "milk", "dairy", "skimmed milk powder", "whey", "whey protein", "casein", "sodium caseinate", "lactose", "butter", "cream", "cheese"],
+    "translations": {
+      "en": ["milk solids", "dairy solids", "whey protein", "lactose"],
+      "hi": ["दूध", "दुग्ध ठोस", "मिल्क सॉलिड्स", "पनीर", "मक्खन"],
+      "ar": ["جوامد الحليب", "حليب", "مصل اللبن", "لاكتوز"]
+    },
+    "category": "dairy"
+  },
+  {
+    "canonical": "Soy Lecithin",
+    "synonyms": ["soy lecithin", "soya lecithin", "ins 322", "ins 322(i)", "e322", "soybean lecithin", "soy protein", "soy flour", "soybeans"],
+    "translations": {
+      "en": ["soy lecithin", "soya lecithin", "soy protein isolate"],
+      "hi": ["सोया लेसिथिन", "सोयाबीन", "सोया"],
+      "ar": ["ليسيثين الصويا", "فول الصويا"]
+    },
+    "category": "soy"
+  },
+  {
+    "canonical": "Citric Acid",
+    "synonyms": ["citric acid", "ins 330", "e330", "acidity regulator 330"],
+    "translations": {
+      "en": ["citric acid", "ins 330", "acidity regulator 330"],
+      "hi": ["साइट्रिक एसिड", "नींबू का सत्त"],
+      "ar": ["حمض الستريك", "ملح الليمون"]
+    },
+    "category": "additive"
+  },
+  {
+    "canonical": "Potassium Chloride",
+    "synonyms": ["potassium chloride", "ins 508", "e508", "potassium salt"],
+    "translations": {
+      "en": ["potassium chloride", "ins 508"],
+      "hi": ["पोटेशियम क्लोराइड"],
+      "ar": ["كلوريد البوتاسيوم"]
+    },
+    "category": "seasoning"
+  },
+  {
+    "canonical": "Sulphites",
+    "synonyms": ["sulphites", "sulfites", "sodium metabisulphite", "ins 220", "ins 221", "ins 222", "ins 223", "ins 224", "ins 228", "e220", "e223", "sulphur dioxide"],
+    "translations": {
+      "en": ["sulphites", "sulfites", "sodium metabisulphite"],
+      "hi": ["सल्फाइट्स", "सोडियम मेटाबाईसल्फाइट"],
+      "ar": ["كبريتيت", "ثاني أكسيد الكبريت"]
+    },
+    "category": "preservative"
+  }
+]

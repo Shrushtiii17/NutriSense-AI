@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary": "#ffffff", "on-tertiary-container": "#fff1ef", "error": "#ba1a1a", "on-secondary": "#ffffff", "primary-fixed": "#a4f3ca", "on-error": "#ffffff", "on-surface": "#0b1f18", "on-primary-container": "#d0ffe3", "on-tertiary-fixed-variant": "#8d131d", "error-container": "#ffdad6", "primary": "#096444", "inverse-primary": "#88d6af", "tertiary-container": "#c63f41", "on-background": "#0b1f18", "secondary-fixed-dim": "#ffb871", "secondary": "#8b5000", "surface-variant": "#d0e8dc", "surface-container-highest": "#d0e8dc", "on-primary-fixed-variant": "#005236", "on-tertiary": "#ffffff", "surface-container": "#dcf3e7", "on-secondary-fixed-variant": "#693c00", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "surface-tint": "#176b4b", "primary-fixed-dim": "#88d6af", "primary-container": "#2e7d5b", "on-tertiary-fixed": "#410005", "surface-bright": "#e7fff2", "surface-container-low": "#e1f9ec", "background": "#e7fff2", "on-primary-fixed": "#002113", "outline": "#6f7a72", "surface": "#e7fff2", "on-secondary-container": "#6a3c00", "tertiary": "#a4262b", "secondary-container": "#fda13a", "surface-dim": "#c8dfd3", "outline-variant": "#bec9c1", "tertiary-fixed": "#ffdad7", "inverse-surface": "#20342c", "on-surface-variant": "#3f4943", "on-secondary-fixed": "#2d1600", "tertiary-fixed-dim": "#ffb3af", "surface-container-high": "#d6eee1", "secondary-fixed": "#ffdcbe", "inverse-on-surface": "#dff6ea" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter": "1.5rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "margin": "2rem", "gutter-mobile": "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-xl": "2rem" }, "fontFamily": { "headline-md": [ "Plus Jakarta Sans" ], "body-xl": [ "Inter" ], "body-sm": [ "Inter" ], "body-md": [ "Inter" ], "label-sm": [ "Inter" ], "body-lg": [ "Inter" ], "label-md": [ "Inter" ], "display-hero": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "label-lg": [ "Inter" ], "display-hero-mobile": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-md": [ "22px", { "lineHeight": "30px", "fontWeight": "600" } ], "body-xl": [ "20px", { "lineHeight": "30px", "fontWeight": "400" } ], "body-sm": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "body-md": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "500" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-md": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "display-hero": [ "44px", { "lineHeight": "52px", "fontWeight": "700" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "headline-sm": [ "18px", { "lineHeight": "26px", "fontWeight": "600" } ], "label-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "600" } ], "display-hero-mobile": [ "32px", { "lineHeight": "40px", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] border-b border-surface-container"><div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="NutriSense AI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6hLXTZTjI403NJoNP0mOPoUOL6ocYSYq7TMk_beIg9rjMdxhVQpGD8UkD2Qrp7UzW1mRk0fCl0cCb_mnZEnl23l1wLMiSaG-zMX3YYKjl5sNcwOrytE8KESos71BjMlyTND6zmPKhcBcVxc2ZNg1-I6xp_fkulli4zvcv9p8OJceE-upU43hcxpOVuD74eOqDY08Z9RndC7Xt5k8nUnJDDuWyCWmrAqO1TDmIwpyk"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">NutriSense AI</span><span class="font-label-sm text-[11px] leading-tight text-on-surface-variant font-medium">Clinical Dietary Intelligence</span></div></div><nav class="hidden md:flex items-center gap-1 sm:gap-2"><a class="font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface px-space-md py-space-sm rounded-xl transition-all" href="#">Home</a><a class="font-label-md text-label-md bg-surface-container text-primary font-semibold px-space-md py-space-sm rounded-xl transition-all" href="#">Scan</a><a class="font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface px-space-md py-space-sm rounded-xl transition-all" href="#">History</a><a class="font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface px-space-md py-space-sm rounded-xl transition-all" href="#">Profile</a></nav></div><div class="flex items-center gap-space-md"><div class="relative flex items-center bg-surface-container-low rounded-xl px-space-sm py-space-xs border border-surface-variant"><span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-1">language</span><select aria-label="Select Language" class="bg-transparent font-label-sm text-label-sm text-on-surface focus:outline-none cursor-pointer pr-1"><option selected="" value="en">English</option><option value="hi">हिंदी (Hindi)</option><option value="ar">العربية (Arabic)</option></select></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low border border-surface-variant"><span class="w-2 h-2 rounded-full bg-primary"></span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface font-semibold">Sunita Sharma</span><span class="font-label-sm text-[11px] leading-[14px] text-on-surface-variant">Type 2 Diabetes &amp; HTN</span></div></div><div class="flex items-center"><img alt="Sunita Sharma Profile" class="w-9 h-9 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgDqxmu_iz8cWa47zNkoq19QgxyLngALsa6Y--F_9GjqnapfZXSIDI1m3QupSoT5dX7If0VfbPR19d4FMHzMXfqDVTt-zm47lhWoYhrEZkuwh9A9AVPNcfsSGfZ0SvkCI5NaQ9qQj-0UForct2GZ5Sl2ApWTSjfwNpgR2ePnuWBO6m-3gWpoO_cccg9sW6IiLxXuDCLVMHZ-W-AtbiyrLXnwRHC-DgNxF08lm918WD"/></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full">
+<div class="max-w-7xl mx-auto w-full px-gutter py-space-md space-y-space-lg">
+<!-- Stepper Header & Active Patient Context -->
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-container">
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-sm text-label-sm font-bold">✓</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through decoration-outline">1. Capture Label</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[16px]">chevron_right</span>
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-sm text-label-sm font-bold">✓</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through decoration-outline">2. OCR Verification</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[16px]">chevron_right</span>
+<div class="flex items-center gap-2 bg-surface-container px-space-sm py-1 rounded-full">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold">3</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Clinical Suitability Report</span>
+</div>
+</div>
+<!-- Active Clinical Patient Context -->
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-xl self-stretch lg:self-auto justify-between lg:justify-start border border-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">medical_information</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Sunita Sharma (Female, 58)</span>
+<span class="font-label-sm text-[11px] leading-[14px] text-tertiary font-medium">Type 2 Diabetes • HTN • Zero-Nut Tolerance</span>
+</div>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">Active Filter</span>
+</div>
+</div>
+<!-- Two-Column Layout Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- ==================== LEFT COLUMN (5 cols / OCR, Package Preview & Mapping) ==================== -->
+<div class="lg:col-span-5 space-y-space-lg">
+<!-- Scanned Packaging Label Card with OCR Overlays -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2 flex-wrap">
+<h1 class="font-headline-md text-headline-md text-on-surface font-bold">Bikaji Aslee Bhujia (150g)</h1>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-surface-container-high text-on-surface-variant font-medium">FSSAI Lic. #10014013000843</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Deep-fried spiced tepary bean &amp; gram flour noodle snack</p>
+</div>
+</div>
+<!-- Image Preview with Bounding Box / Scan Reticle Overlay -->
+<div class="relative w-full rounded-xl overflow-hidden bg-surface-container border border-surface-variant shadow-inner aspect-[4/3] group">
+<img alt="Scanned packaging of Bikaji Aslee Bhujia with highlighted nutrition and ingredient panel" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Close up studio photograph of an Indian snack package Bikaji Aslee Bhujia with vibrant yellow and red labeling on a pristine clinical laboratory testing surface with ambient soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUnF6He2pCHXtTfOuq832hgyxHlqNA1zKsjmR3kG9UYnCAObQGbNdDml97Gjr61z2zwW609seIi8SLj1mW4h0917ASfyLcZoI_UK7eGXbQpf_w9o2_Bbg38q3iMyYr5AK862ooxHs7Eimgl5HFo5AMiZckwQXGo4VJ5tLeSXFb1y5OMS7-lbChQ34nEukbYRui83hxw49MZrE0HmPZtqTh_VXk4RXDgaxuFjq0NJW_"/>
+<!-- OCR Active Bounding Boxes Overlay -->
+<div class="absolute inset-0 pointer-events-none p-3 flex flex-col justify-between bg-gradient-to-t from-black/50 via-transparent to-black/20">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-primary text-on-primary shadow-sm backdrop-blur-md">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright animate-ping"></span> Live OCR Analyzed
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-black/60 text-white backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed">verified</span> 99.4% Optical Fidelity
+          </span>
+</div>
+<!-- Bounding Box Annotations inside frame -->
+<div class="relative w-full h-32 border border-primary/60 rounded bg-primary/10 flex flex-col justify-end p-2 backdrop-blur-[1px]">
+<span class="absolute top-1 left-1.5 text-[10px] font-mono font-semibold bg-primary text-on-primary px-1.5 py-0.5 rounded shadow">REGION: INGREDIENTS_HI_EN</span>
+<div class="flex items-center justify-between text-white text-[11px] font-medium drop-shadow-sm">
+<span>Detection: 16 tokens extracted</span>
+<span class="text-tertiary-fixed font-semibold">1 Alert Region flagged</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Metadata Strip -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<div class="bg-surface-container-low p-space-sm rounded-xl space-y-0.5">
+<span class="text-[11px] text-on-surface-variant font-medium uppercase tracking-wider">Detected Script</span>
+<div class="flex items-center gap-1 font-label-md text-label-md text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary text-[18px]">translate</span> Devanagari &amp; Latin
+        </div>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl space-y-0.5">
+<span class="text-[11px] text-on-surface-variant font-medium uppercase tracking-wider">Lot &amp; Timestamp</span>
+<div class="flex items-center gap-1 font-label-md text-label-md text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span> B24-X09A • 2m ago
+        </div>
+</div>
+</div>
+<!-- Retake & Image Actions -->
+<div class="flex items-center gap-space-sm pt-1">
+<button class="flex-1 flex items-center justify-center gap-2 px-space-md py-2.5 rounded-xl bg-surface-container text-on-surface hover:bg-surface-variant font-label-md text-label-md transition">
+<span class="material-symbols-outlined text-[18px]">crop_free</span> View Original Full Image
+      </button>
+<button class="flex-1 flex items-center justify-center gap-2 px-space-md py-2.5 rounded-xl bg-surface-container-low text-primary hover:bg-surface-container font-label-md text-label-md transition">
+<span class="material-symbols-outlined text-[18px]">flip_camera_ios</span> Retake / Re-scan
+      </button>
+</div>
+</div>
+<!-- Extracted Label Text & OCR Findings Panel -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">document_scanner</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Extracted Label Text &amp; OCR Findings</h2>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Dual-script transcription verbatim from physical back-of-pack</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-[11px] bg-primary-fixed text-on-primary-fixed font-semibold">Confidence 98%</span>
+</div>
+<!-- Verbatim Detected Multi-Script Text Box -->
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-space-sm font-mono text-[13px] leading-relaxed text-on-surface border border-surface-variant">
+<div class="text-[11px] uppercase font-bold text-on-surface-variant tracking-wider pb-1 border-b border-surface-variant flex items-center justify-between">
+<span>Raw Scanned String (Hindi + English)</span>
+<span class="text-primary font-semibold">UTF-8 Parsed</span>
+</div>
+<p class="text-on-surface">
+<span class="bg-primary-fixed/60 px-1 py-0.5 rounded text-on-primary-fixed font-semibold">मोठ दाल का आटा</span> (Moth Bean Flour 43%), <span class="bg-primary-fixed/60 px-1 py-0.5 rounded text-on-primary-fixed font-semibold">बेसन</span> (Gram Flour 12%), <span class="bg-secondary-fixed/70 px-1 py-0.5 rounded text-on-secondary-fixed font-semibold">पामोलीन तेल</span> (Refined Palmolein), <span class="bg-secondary-fixed/70 px-1 py-0.5 rounded text-on-secondary-fixed font-semibold">आयोडाइज़्ड नमक</span> (Iodized Salt 2.8%), <span class="bg-tertiary-fixed px-1 py-0.5 rounded text-on-tertiary-fixed font-semibold">गुड़ सत्त</span> (Invert Sugar), <span class="bg-tertiary-fixed px-1 py-0.5 rounded text-on-tertiary-fixed font-semibold">माल्टोडेक्सट्रिन</span> (Maltodextrin), लाल मिर्च, काली मिर्च, <span class="bg-surface-container px-1 py-0.5 rounded">INS 500(ii)</span>, <span class="bg-surface-container px-1 py-0.5 rounded">INS 330</span>. <span class="bg-tertiary text-on-tertiary px-1 py-0.5 rounded font-bold">एलर्जी चेतावनी: इस कारखाने में नट्स (peanuts &amp; tree nuts) संसाधित होते हैं।</span>
+</p>
+</div>
+<!-- Word Tags with Fast Severity Pill Badges -->
+<div class="space-y-1.5">
+<span class="font-label-sm text-[12px] text-on-surface-variant font-medium">Mapped Linguistic Entities (16 detected):</span>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">warning</span> नट्स अंश / Tree Nuts
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> गुड़ सत्त (Invert Sugar)
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> माल्टोडेक्सट्रिन (Maltodextrin)
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-secondary-fixed text-on-secondary-fixed">
+          पामोलीन तेल (Palmolein)
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-secondary-fixed text-on-secondary-fixed">
+          आयोडाइज़्ड नमक (420mg Na)
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-primary-fixed text-on-primary-fixed">
+          मोठ दाल / Moth Bean
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-semibold bg-primary-fixed text-on-primary-fixed">
+          बेसन / Gram Flour
+        </span>
+</div>
+</div>
+</div>
+<!-- How We Understood This Label Table -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">translate</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">How we understood this label</h2>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Multi-script OCR parsing &amp; clinical taxonomic normalization</p>
+</div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant bg-surface-container-low px-2.5 py-1 rounded-full">FSSAI / ICMR-NIN</span>
+</div>
+<div class="overflow-x-auto rounded-xl bg-surface-container-low p-1 border border-surface-variant">
+<table class="w-full text-left border-collapse text-[13px]">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border-b border-surface-variant">
+<th class="py-2 px-2.5 font-semibold">Raw Label Text</th>
+<th class="py-2 px-2.5 font-semibold">Standard Ingredient</th>
+<th class="py-2 px-2.5 font-semibold text-right">Clinical Class</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-sm text-[13px]">
+<tr class="hover:bg-surface-container transition-all">
+<td class="py-2 px-2.5 font-medium text-on-surface">गुड़ सत्त (Invert Sugar)</td>
+<td class="py-2 px-2.5 text-primary font-medium">Free Fructose-Glucose</td>
+<td class="py-2 px-2.5 text-right"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed">High-GI Sugar</span></td>
+</tr>
+<tr class="hover:bg-surface-container transition-all">
+<td class="py-2 px-2.5 font-medium text-on-surface">माल्टोडेक्सट्रिन (Maltodextrin)</td>
+<td class="py-2 px-2.5 text-primary font-medium">GI ~110 Starch Polymer</td>
+<td class="py-2 px-2.5 text-right"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed">Spike Surge</span></td>
+</tr>
+<tr class="hover:bg-surface-container transition-all">
+<td class="py-2 px-2.5 font-medium text-on-surface">पामोलीन तेल (Palmolein)</td>
+<td class="py-2 px-2.5 text-primary font-medium">Refined Palm Olein Oil</td>
+<td class="py-2 px-2.5 text-right"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-secondary-fixed text-on-secondary-fixed">Saturated Fat</span></td>
+</tr>
+<tr class="hover:bg-surface-container transition-all">
+<td class="py-2 px-2.5 font-medium text-on-surface">INS 500(ii) / बेकिंग सोडा</td>
+<td class="py-2 px-2.5 text-primary font-medium">Sodium Bicarbonate</td>
+<td class="py-2 px-2.5 text-right"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-secondary-fixed text-on-secondary-fixed">Sodium Load</span></td>
+</tr>
+<tr class="hover:bg-surface-container transition-all">
+<td class="py-2 px-2.5 font-medium text-on-surface">नट्स अंश / Tree Nut Traces</td>
+<td class="py-2 px-2.5 text-tertiary font-medium">Tree Nut Cross-Contact</td>
+<td class="py-2 px-2.5 text-right"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-tertiary text-on-tertiary">Anaphylaxis</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- ==================== RIGHT COLUMN (7 cols / Clinical Analysis & Recommendations) ==================== -->
+<div class="lg:col-span-7 space-y-space-lg">
+<!-- Critical Allergen Warning Tripwire -->
+<div class="bg-tertiary-fixed text-on-tertiary-fixed p-space-lg rounded-xl shadow-sm border border-tertiary-container/30 flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">Severe Allergen Tripwire Triggered: Tree Nut Traces Detected</span>
+<span class="px-2 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary text-on-tertiary font-bold tracking-wide uppercase">Critical Safety</span>
+</div>
+<p class="font-body-md text-body-md text-on-tertiary-fixed">
+        Manufacturer disclaimer identifies: <em class="font-semibold">"Manufactured in a facility handling peanuts &amp; tree nuts."</em> This conflicts directly with Sunita's registered anaphylaxis zero-tolerance threshold. Avoid intake if strict allergen separation is mandated by your physician.
+      </p>
+</div>
+</div>
+<!-- Circular Suitability Gauge & Intelligence Confidence (Side-by-Side Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<!-- Primary Circular Diagnostic Gauge Card (7 of 12) -->
+<div class="md:col-span-7 bg-surface-container-lowest p-space-md sm:p-space-lg rounded-xl shadow-sm border border-surface-container flex flex-col justify-between space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[22px]">troubleshoot</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Suitability Index</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full font-label-sm text-[11px] bg-tertiary text-on-tertiary font-bold tracking-wide">
+          NOT RECOMMENDED
+        </span>
+</div>
+<!-- Circular SVG Gauge -->
+<div class="flex items-center gap-space-md py-1">
+<div class="relative w-36 h-36 shrink-0 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 120 120">
+<circle cx="60" cy="60" fill="transparent" r="50" stroke="#EBF4EE" stroke-width="10"></circle>
+<!-- Score 38% -> Circumference = 314.15; stroke-dashoffset = 314.15 * (1 - 0.38) = 194.77 -->
+<circle class="text-tertiary" cx="60" cy="60" fill="transparent" r="50" stroke="currentColor" stroke-dasharray="314.15" stroke-dashoffset="194.77" stroke-linecap="round" stroke-width="10"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-display-hero text-[38px] leading-none font-bold text-tertiary">38%</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant font-medium mt-1">Suitability Score</span>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-[16px] leading-snug text-on-surface font-bold">Unsuitable for Prescribed Clinical Parameters</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant leading-relaxed">
+            Algorithmic evaluation identifies critical divergence across glycemic target and systolic sodium constraints.
+          </p>
+</div>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary-fixed text-on-tertiary-fixed font-semibold">
+<span class="material-symbols-outlined text-[14px]">close</span> High Glycemic Impact
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary-fixed text-on-tertiary-fixed font-semibold">
+<span class="material-symbols-outlined text-[14px]">blood_pressure</span> High Sodium Load
+        </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-secondary-fixed text-on-secondary-fixed font-semibold">
+<span class="material-symbols-outlined text-[14px]">warning</span> High Saturated Fat
+        </span>
+</div>
+</div>
+<!-- Right Confidence Card (5 of 12) -->
+<div class="md:col-span-5 bg-surface-container-lowest p-space-md sm:p-space-lg rounded-xl shadow-sm border border-surface-container flex flex-col justify-between space-y-space-sm">
+<div class="space-y-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Analysis Confidence</span>
+<div class="flex items-center gap-1 text-primary bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">verified</span> 82% Clinical
+          </div>
+</div>
+<div class="p-2.5 bg-surface-container-low rounded-xl space-y-1.5 border border-surface-variant">
+<div class="flex items-center justify-between font-label-sm text-[11px] text-on-surface font-semibold">
+<span>Biomarker Mapping</span>
+<span>16 / 16 Ingredients</span>
+</div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[82%] rounded-full"></div>
+</div>
+</div>
+<div class="space-y-1.5">
+<h4 class="font-label-sm text-[12px] text-on-surface font-bold uppercase tracking-wider">Patient Guardrails</h4>
+<div class="space-y-1 text-[12px]">
+<div class="flex items-center justify-between p-1.5 rounded-lg bg-surface-container-low">
+<span class="flex items-center gap-1.5 text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Glycemic Target (&lt; 140)
+              </span>
+<span class="font-semibold text-tertiary">Breached</span>
+</div>
+<div class="flex items-center justify-between p-1.5 rounded-lg bg-surface-container-low">
+<span class="flex items-center gap-1.5 text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Snack Sodium (&lt; 320mg)
+              </span>
+<span class="font-semibold text-tertiary">Breached</span>
+</div>
+<div class="flex items-center justify-between p-1.5 rounded-lg bg-surface-container-low">
+<span class="flex items-center gap-1.5 text-on-surface">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Tree Nut Zero Threshold
+              </span>
+<span class="font-semibold text-tertiary">Breached</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-2 border-t border-surface-variant flex items-center gap-1.5 text-[11px] text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[16px]">local_hospital</span>
+<span>Synced with Endocrinology Profile #NS-89024</span>
+</div>
+</div>
+</div>
+<!-- Diagnostic Metrics Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1 border border-surface-variant">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Metabolic Conflicts</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">error</span>
+</div>
+<div class="font-headline-lg text-[22px] leading-tight font-bold text-tertiary">3 Conditions</div>
+<span class="font-label-sm text-[12px] text-on-surface-variant">T2D, HTN, Cross-Allergen</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1 border border-surface-variant">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Est. Glycemic Rise</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">trending_up</span>
+</div>
+<div class="font-headline-lg text-[22px] leading-tight font-bold text-secondary">+32 mg/dL</div>
+<span class="font-label-sm text-[12px] text-on-surface-variant">Estimated postprandial peak</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1 border border-surface-variant">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Sodium per 50g</span>
+<span class="material-symbols-outlined text-secondary text-[18px]">water_drop</span>
+</div>
+<div class="font-headline-lg text-[22px] leading-tight font-bold text-on-surface">420 mg</div>
+<span class="font-label-sm text-[12px] text-tertiary font-semibold">131% of snack limit (320mg)</span>
+</div>
+</div>
+<!-- Why This Score — Clinical Breakdown by Impact -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">science</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Why this score — Clinical Breakdown by Impact</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sorted by metabolic significance for Sunita's dual chronic condition profile</p>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1 rounded-xl text-on-surface font-label-sm text-label-sm border border-surface-variant shrink-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">sort</span>
+<span class="font-medium text-[12px]">Impact: Highest to Lowest</span>
+</div>
+</div>
+<!-- Ingredient Rows List -->
+<div class="space-y-space-sm">
+<!-- Row 1: Trace Tree Nuts -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">emergency</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Trace Tree Nuts / नट्स अंश</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary text-on-tertiary font-semibold">Severe Risk • Allergen</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Anaphylaxis trigger flagged via packaging facility cross-contamination statement. Potential presence of almond and cashew processing residues.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-tertiary font-bold uppercase tracking-wider">Absolute Contraindication</span>
+</div>
+</div>
+<!-- Row 2: Invert Sugar -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">bloodtype</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Invert Sugar / गुड़ सत्त (इन्वर्ट शुगर)</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary-fixed text-on-tertiary-fixed font-semibold">High Risk • Diabetes</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Rapidly absorbed liquid glucose-fructose disaccharide. Triggers an acute postprandial glucose spike exceeding your 140 mg/dL clinical threshold.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-tertiary font-semibold">+18 mg/dL spike share</span>
+</div>
+</div>
+<!-- Row 3: Maltodextrin -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">show_chart</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Maltodextrin / माल्टोडेक्सट्रिन</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-tertiary-fixed text-on-tertiary-fixed font-semibold">High Risk • Glycemic Surge</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Processed high-glycemic polysaccharide with an estimated Glycemic Index of ~110 (higher than standard sucrose). Induces sharp pancreatic beta-cell stress.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-tertiary font-semibold">GI ~110 Index</span>
+</div>
+</div>
+<!-- Row 4: Refined Palm Oil -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">opacity</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Refined Palm Oil / पामोलीन तेल</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-secondary-fixed text-on-secondary-fixed font-semibold">Medium Risk • BP / Lipids</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Contains ~44% saturated palmitic acid. Promotes microvascular inflammation and challenges LDL-cholesterol management for hypertensive patients.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-secondary font-semibold">14.8g Sat. Fat / 100g</span>
+</div>
+</div>
+<!-- Row 5: Iodized Salt -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">grain</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Iodized Salt (Sodium 420mg/serving) / आयोडाइज़्ड नमक</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-secondary-fixed text-on-secondary-fixed font-semibold">Medium Risk • Hypertension</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Single portion delivers 420 mg of elemental sodium, significantly surpassing Sunita's 320 mg single-snack threshold, inducing potential fluid volume expansion.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-secondary font-semibold">420 mg Sodium</span>
+</div>
+</div>
+<!-- Row 6: Moth Bean & Gram Flour -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border border-surface-variant">
+<div class="flex items-start gap-space-md flex-1">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Moth Bean &amp; Gram Flour (Besan) / मोथ दाल व बेसन</span>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-primary-fixed text-on-primary-fixed font-semibold">Optimal • Legume Base</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant">
+              Traditional protein-rich legume flour with intact complex fibers. Naturally favorable glycemic response when uncompromised by refined deep-frying.
+            </p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-sm text-[12px] text-primary font-semibold">Beneficial Fiber Component</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Ingredient Meanings & Additive Guide (Interactive Accordion) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">menu_book</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Ingredient Meanings &amp; Additive Guide</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clinical translation of tricky additives &amp; INS codes found on this packaging</p>
+</div>
+</div>
+<span class="hidden sm:inline-block font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">Interactive Glossary</span>
+</div>
+<div class="space-y-space-sm" id="accordion-group">
+<!-- Accordion Item 1 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden transition border border-surface-variant">
+<button class="w-full p-space-md text-left flex items-center justify-between focus:outline-none" onclick="toggleAccordion('acc-1', 'icon-1')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">What is Invert Sugar and why is it problematic?</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-1">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-2" id="acc-1">
+<p>
+            Invert sugar is an enzymatically hydro-split solution of sucrose into equal parts unbounded glucose and unbounded fructose. Because bonds are pre-split, it demands zero digestive enzymatic cleavage in the gut and diffuses into your bloodstream significantly faster than cane sugar. For an individual managing Type 2 Diabetes, this produces severe postprandial glucose volatility.
+          </p>
+</div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden transition border border-surface-variant">
+<button class="w-full p-space-md text-left flex items-center justify-between focus:outline-none" onclick="toggleAccordion('acc-2', 'icon-2')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">What is Maltodextrin and how does it hide on labels?</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-2">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-2" id="acc-2">
+<p>
+            Maltodextrin is a highly hydrolyzed corn or wheat starch polymer used by commercial food packagers as a bulking agent and carrier for flavor powders. Because it is chemically classified as a complex polysaccharide rather than a mono- or disaccharide, brands can legally exclude it from the "Sugar" line on front-of-pack labels. In reality, its glycemic index (GI 105–115) is higher than pure glucose.
+          </p>
+</div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden transition border border-surface-variant">
+<button class="w-full p-space-md text-left flex items-center justify-between focus:outline-none" onclick="toggleAccordion('acc-3', 'icon-3')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">INS 500(ii) — Sodium Bicarbonate (Baking Soda)</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-3">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-2" id="acc-3">
+<p>
+            An authorized leavening agent and acidity regulator that gives the noodle strands their porous, crispy crunch. While completely non-glycemic and safe for metabolic diabetics, each gram supplies additional sodium cations that compound existing hypertensive blood pressure targets.
+          </p>
+</div>
+</div>
+<!-- Accordion Item 4 -->
+<div class="rounded-xl bg-surface-container-low overflow-hidden transition border border-surface-variant">
+<button class="w-full p-space-md text-left flex items-center justify-between focus:outline-none" onclick="toggleAccordion('acc-4', 'icon-4')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">INS 330 — Citric Acid</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" id="icon-4">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-2" id="acc-4">
+<p>
+            A bio-identical organic citrus acid utilized to maintain pH freshness and deliver a mild tartness. It carries zero glycemic load, produces no sodium burden, and is evaluated as clinically neutral for metabolic cardiovascular health.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Suggested Safer Alternatives for Sunita -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm border border-surface-container space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">recommend</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Suggested Safer Alternatives for Sunita</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Clinically verified zero-nut snacks matching low-sodium &amp; low-GI parameters</p>
+</div>
+<span class="px-3 py-1 rounded-full font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed font-semibold">Personalized Match</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Alternative 1: Roasted Makhana -->
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-space-md flex flex-col justify-between hover:shadow-md transition border border-surface-variant">
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-primary-container text-on-primary font-bold">92% Optimal Match</span>
+<span class="font-label-sm text-[12px] text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">verified</span> 0g Added Sugar
+            </span>
+</div>
+<div class="flex gap-space-sm">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest shrink-0 overflow-hidden border border-surface-variant">
+<img alt="Roasted Makhana snack" class="w-full h-full object-cover" data-alt="Overhead photo of a bowl filled with crisp lightly roasted organic makhana fox nuts seasoned with pink Himalayan salt and fresh turmeric, clean presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSTeaIeQVJymzC111b8s9A8igXWipT7ZE7X0WwdF2UeYECtS2vCl76G3mSHbgLpDxPbnhJ26DRMM1RRxHDyqFzsBe2tlRAQTxOa0Ah030RTgDpHC5rpa63_nSiBe55cw_36aVkMmU_gxNakhQysm1VA1GKnE3n_jbIuIDN-iIGbX08OEA2IAf7k37fec2VD63MA9TbHIEzeP44aaTJ0AJr_a5smJrZAFLNovb5c8SU"/>
+</div>
+<div class="space-y-0.5">
+<h3 class="font-headline-sm text-[15px] text-on-surface font-semibold leading-snug">Roasted Makhana (Foxnuts) with Turmeric</h3>
+<p class="font-body-sm text-[12px] leading-relaxed text-on-surface-variant">Low GI (35), sodium &lt;90mg, certified zero-nut facility.</p>
+</div>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-variant">
+<div class="flex items-center gap-2 text-[11px] font-medium text-on-surface-variant">
+<span>Carbs: 14g</span>
+<span>•</span>
+<span>Sodium: 85mg</span>
+</div>
+<button class="px-3 py-1 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-sm text-[12px] font-semibold transition">
+            Swap Snack
+          </button>
+</div>
+</div>
+<!-- Alternative 2: Spiced Roasted Chana -->
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-space-md flex flex-col justify-between hover:shadow-md transition border border-surface-variant">
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-[11px] bg-primary-container text-on-primary font-bold">88% Optimal Match</span>
+<span class="font-label-sm text-[12px] text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">verified</span> High Fiber
+            </span>
+</div>
+<div class="flex gap-space-sm">
+<div class="w-16 h-16 rounded-xl bg-surface-container-highest shrink-0 overflow-hidden border border-surface-variant">
+<img alt="Roasted Chana snack" class="w-full h-full object-cover" data-alt="Roasted Bengal gram spiced chana in a white modern ceramic cup on a sage green textured backdrop, warm natural daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD87bRAcKXkSd2WxwRr7gyHDolF6CI7bQKeJyf198120pDQkDXh1K-X29xWmtF9jt7WLLiFA-cCH1PlCGte6dyBc2LDCU5TfHfdoACAhwwS0FnUEC-4mxZzpi6i28SBt4-0L0Tfq6ksEDl2lUyEMAoMdiAAR8Jc37vinFOc5S3T1kdVaq8HwQ2Wt586RFNz2yqi3fwIxsb8AGB1XLHrddhMyKnH-yelHWIJbNWWU0gG"/>
+</div>
+<div class="space-y-0.5">
+<h3 class="font-headline-sm text-[15px] text-on-surface font-semibold leading-snug">Spiced Roasted Chana (Bengal Gram)</h3>
+<p class="font-body-sm text-[12px] leading-relaxed text-on-surface-variant">Soluble beta-glucans help stabilize insulin sensitivity.</p>
+</div>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-surface-variant">
+<div class="flex items-center gap-2 text-[11px] font-medium text-on-surface-variant">
+<span>Carbs: 18g</span>
+<span>•</span>
+<span>Sodium: 120mg</span>
+</div>
+<button class="px-3 py-1 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-sm text-[12px] font-semibold transition">
+            Swap Snack
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Right Column -->
+</div>
+<!-- End Grid -->
+<!-- Bottom Action Dock Bar -->
+<div class="bg-surface-container-lowest p-space-md sm:p-space-lg rounded-xl shadow-sm border border-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-lg py-3 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md font-semibold transition shadow-sm" id="btn-save">
+<span class="material-symbols-outlined text-[20px]">bookmark</span> Save Result
+    </button>
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-3 rounded-xl bg-surface-container text-on-surface hover:bg-surface-variant font-label-md text-label-md font-semibold transition" id="btn-scan">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span> Scan Another
+    </button>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-3 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md transition border border-surface-variant" id="btn-compare">
+<span class="material-symbols-outlined text-[20px]">compare_arrows</span> Compare with Previous
+    </button>
+<button class="flex-1 sm:flex-none flex items-center justify-center gap-2 px-space-md py-3 rounded-xl bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md transition border border-surface-variant" id="btn-diary">
+<span class="material-symbols-outlined text-[20px]">post_add</span> Log to Diary
+    </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full bg-surface-container-low py-space-xl mt-space-xl border-t border-surface-container">
+<div class="max-w-7xl mx-auto px-gutter space-y-space-md">
+<div class="p-space-md rounded-xl bg-surface-container flex items-start gap-space-md border border-surface-variant">
+<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">info</span>
+<div class="space-y-1">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Clinical Decision Support Advisory</span>
+<p class="font-body-sm text-[13px] leading-relaxed text-on-surface-variant">
+          NutriSense AI automated reports generate predictive nutritional scoring based upon verified ingredient text extraction against established medical reference guidelines. Guidance only, not medical advice. In the event of emergency allergen reactions, seek immediate tertiary medical intervention.
+        </p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-2">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<p class="font-body-sm text-[13px] text-on-surface-variant text-center md:text-left">
+          NutriSense AI complies with NDHM &amp; GCC Health Tech standards.
+        </p>
+</div>
+<div class="flex items-center gap-space-lg">
+<span class="font-label-sm text-label-sm text-on-surface-variant">© 2025 NutriSense Health Systems</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+  function toggleAccordion(contentId, iconId) {
+    const el = document.getElementById(contentId);
+    const icon = document.getElementById(iconId);
+    if (!el || !icon) return;
+    
+    if (el.classList.contains('hidden')) {
+      el.classList.remove('hidden');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      el.classList.add('hidden');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  // Micro-interaction handlers for simulated buttons
+  document.addEventListener('DOMContentLoaded', () => {
+    const saveBtn = document.getElementById('btn-save');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', () => {
+        saveBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span> Saved to Patient Profile';
+        saveBtn.classList.remove('bg-primary');
+        saveBtn.classList.add('bg-primary-container');
+        setTimeout(() => {
+          saveBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">bookmark</span> Save Result';
+          saveBtn.classList.add('bg-primary');
+          saveBtn.classList.remove('bg-primary-container');
+        }, 2500);
+      });
+    }
+  });
+</script>
+</body></html>
