@@ -28,6 +28,7 @@ import { useAuth } from '../context/AuthContext';
 import { getProfile } from '../services/profile';
 import { recognizeText } from '../ocr/ocrEngine';
 import { extractIngredients } from '../ocr/extractIngredients';
+import { recognizeIngredients, nlpResultToIngredientItems } from '../services/nlpService';
 import { scanStore, type ScanImage } from '../store/scanStore';
 import type { ScanState } from '../store/scanStore';
 import type { OCRResult } from '../ocr/ocrEngine';
@@ -810,6 +811,22 @@ export const ScanPage: React.FC = () => {
 
         scanStore.setError(reason);
         return;
+      }
+
+      // Enhance with AI NLP recognition
+      scanStore.setProgress(95, 'Standardizing ingredients with AI…');
+      try {
+        const textToProcess = bestExtract.sectionText || bestOCR!.rawText;
+        const nlpResult = await recognizeIngredients(textToProcess);
+        if (nlpResult.ingredients && nlpResult.ingredients.length > 0) {
+          const aiIngredients = nlpResultToIngredientItems(nlpResult);
+          bestExtract = {
+            ...bestExtract,
+            ingredients: aiIngredients,
+          };
+        }
+      } catch (nlpErr) {
+        console.warn('[ScanPage] AI ingredient recognition fallback:', nlpErr);
       }
 
       scanStore.setResult(bestOCR!, bestExtract);

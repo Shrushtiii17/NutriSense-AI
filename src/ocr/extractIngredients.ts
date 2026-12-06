@@ -38,6 +38,12 @@ export interface IngredientItem {
    * Null when no matching words were found.
    */
   bbox: OCRBoundingBox | null;
+  /** Standardized canonical name mapped from reference dictionary */
+  canonicalName?: string;
+  /** Detected INS / E additive code (e.g. "INS 621", "E322") */
+  additiveCode?: string | null;
+  /** Whether recognition or mapping is uncertain */
+  isUncertain?: boolean;
 }
 
 export interface NutritionEntry {

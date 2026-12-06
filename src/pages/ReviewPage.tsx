@@ -34,6 +34,7 @@ import { useAuth } from '../context/AuthContext';
 import { getProfile } from '../services/profile';
 import { recognizeText } from '../ocr/ocrEngine';
 import { extractIngredients } from '../ocr/extractIngredients';
+import { recognizeIngredients, nlpResultToIngredientItems } from '../services/nlpService';
 import { scanStore } from '../store/scanStore';
 import type { ScanState } from '../store/scanStore';
 import type { OCRBoundingBox, OCRResult } from '../ocr/ocrEngine';
@@ -64,6 +65,9 @@ interface EditableIngredient {
   bbox: OCRBoundingBox | null;
   isManuallyAdded: boolean;
   isEditing: boolean;
+  canonicalName?: string;
+  additiveCode?: string | null;
+  isUncertain?: boolean;
 }
 
 // ---------------------------------------------------------------------------
@@ -85,6 +89,9 @@ function flattenIngredients(items: IngredientItem[]): EditableIngredient[] {
       bbox: item.bbox,
       isManuallyAdded: false,
       isEditing: false,
+      canonicalName: item.canonicalName,
+      additiveCode: item.additiveCode,
+      isUncertain: item.isUncertain,
     });
     if (item.children.length > 0) {
       out.push(...flattenIngredients(item.children));
@@ -231,7 +238,22 @@ const IngredientChip: React.FC<ChipProps> = ({ item, onDelete, onRename }) => {
       <div className="bg-error-container/20 rounded-xl p-space-md flex flex-col gap-1.5">
         <div className="flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-tertiary flex-shrink-0" />
-          <span className="flex-1 font-label-md text-label-md text-on-surface">{item.name}</span>
+          <span className="flex-1 font-label-md text-label-md text-on-surface">
+            {item.name}
+            {item.canonicalName && item.canonicalName !== 'unknown' && item.canonicalName.toLowerCase() !== item.name.toLowerCase() && (
+              <span className="ml-1.5 text-[11px] text-primary/75 italic">({item.canonicalName})</span>
+            )}
+          </span>
+          {item.additiveCode && (
+            <span className="px-1.5 py-0.5 rounded text-[10px] bg-secondary-container text-on-secondary-container font-mono">
+              {item.additiveCode}
+            </span>
+          )}
+          {item.isUncertain && (
+            <span className="px-1.5 py-0.5 rounded text-[10px] bg-amber-500/15 text-amber-700 dark:text-amber-300 font-medium">
+              Uncertain
+            </span>
+          )}
           {item.confidence !== null && (
             <span className="text-[11px] font-label-sm text-on-surface-variant opacity-70">
               {item.confidence}%
@@ -257,7 +279,22 @@ const IngredientChip: React.FC<ChipProps> = ({ item, onDelete, onRename }) => {
     return (
       <div className="flex items-center gap-2 bg-surface-container-low rounded-xl px-3 py-2">
         <span className="w-2 h-2 rounded-full bg-secondary flex-shrink-0" />
-        <span className="flex-1 font-label-md text-label-md text-on-surface">{item.name}</span>
+        <span className="flex-1 font-label-md text-label-md text-on-surface">
+          {item.name}
+          {item.canonicalName && item.canonicalName !== 'unknown' && item.canonicalName.toLowerCase() !== item.name.toLowerCase() && (
+            <span className="ml-1.5 text-[11px] text-primary/75 italic">({item.canonicalName})</span>
+          )}
+        </span>
+        {item.additiveCode && (
+          <span className="px-1.5 py-0.5 rounded text-[10px] bg-secondary-container text-on-secondary-container font-mono">
+            {item.additiveCode}
+          </span>
+        )}
+        {item.isUncertain && (
+          <span className="px-1.5 py-0.5 rounded text-[10px] bg-amber-500/15 text-amber-700 dark:text-amber-300 font-medium">
+            Uncertain
+          </span>
+        )}
         {item.confidence !== null && (
           <span className="text-[11px] font-label-sm text-on-surface-variant opacity-70">
             {item.confidence}%
@@ -279,7 +316,17 @@ const IngredientChip: React.FC<ChipProps> = ({ item, onDelete, onRename }) => {
   return (
     <div className="flex items-center gap-2 bg-surface-container rounded-full px-3 py-1.5">
       <span className="w-2 h-2 rounded-full bg-primary flex-shrink-0" />
-      <span className="flex-1 font-label-md text-label-md text-on-surface">{item.name}</span>
+      <span className="flex-1 font-label-md text-label-md text-on-surface">
+        {item.name}
+        {item.canonicalName && item.canonicalName !== 'unknown' && item.canonicalName.toLowerCase() !== item.name.toLowerCase() && (
+          <span className="ml-1.5 text-[11px] text-primary/75 italic">({item.canonicalName})</span>
+        )}
+      </span>
+      {item.additiveCode && (
+        <span className="px-1.5 py-0.5 rounded text-[10px] bg-secondary-container text-on-secondary-container font-mono">
+          {item.additiveCode}
+        </span>
+      )}
       {item.confidence !== null && (
         <span className="text-[11px] font-label-sm text-on-surface-variant opacity-70">
           {item.confidence}%
@@ -435,11 +482,40 @@ export const ReviewPage: React.FC = () => {
     setAddText('');
   }, [addText]);
 
+  const [isEnhancing, setIsEnhancing] = useState(false);
+
   const resetToRaw = useCallback(() => {
     if (scan.extractResult?.found) {
       setLocalIngredients(flattenIngredients(scan.extractResult.ingredients));
     }
   }, [scan.extractResult]);
+
+  const enhanceWithAi = useCallback(async () => {
+    if (localIngredients.length === 0 || isEnhancing) return;
+    setIsEnhancing(true);
+    try {
+      const combinedText = localIngredients.map((i) => i.name).join(', ');
+      const result = await recognizeIngredients(combinedText);
+      if (result.ingredients && result.ingredients.length > 0) {
+        const enhanced: EditableIngredient[] = result.ingredients.map((item) => ({
+          id: makeId(),
+          name: item.originalText,
+          confidence: item.confidence,
+          bbox: null,
+          isManuallyAdded: false,
+          isEditing: false,
+          canonicalName: item.canonicalName,
+          additiveCode: item.additiveCode,
+          isUncertain: item.isUncertain,
+        }));
+        setLocalIngredients(enhanced);
+      }
+    } catch (err) {
+      console.warn('AI enhancement failed:', err);
+    } finally {
+      setIsEnhancing(false);
+    }
+  }, [localIngredients, isEnhancing]);
 
   // ---------------------------------------------------------------------------
   // Re-run OCR
@@ -478,6 +554,20 @@ export const ReviewPage: React.FC = () => {
       }
 
       if (bestOCR && bestExtract) {
+        if (bestExtract.found) {
+          try {
+            const textToProcess = bestExtract.sectionText || bestOCR.rawText;
+            const nlpResult = await recognizeIngredients(textToProcess);
+            if (nlpResult.ingredients && nlpResult.ingredients.length > 0) {
+              bestExtract = {
+                ...bestExtract,
+                ingredients: nlpResultToIngredientItems(nlpResult),
+              };
+            }
+          } catch (nlpErr) {
+            console.warn('[ReviewPage] AI re-run fallback:', nlpErr);
+          }
+        }
         scanStore.setResult(bestOCR, bestExtract);
       }
     } catch {
@@ -510,6 +600,9 @@ export const ReviewPage: React.FC = () => {
       children: [],
       confidence: i.confidence,
       bbox: i.bbox,
+      canonicalName: i.canonicalName,
+      additiveCode: i.additiveCode,
+      isUncertain: i.isUncertain,
     }));
 
     scanStore.setState({
@@ -816,13 +909,24 @@ export const ReviewPage: React.FC = () => {
                     {localIngredients.length}
                   </span>
                 </div>
-                <button
-                  type="button"
-                  onClick={resetToRaw}
-                  className="font-label-sm text-[11px] text-on-surface-variant hover:text-primary transition-colors"
-                >
-                  Reset to raw
-                </button>
+                <div className="flex items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={enhanceWithAi}
+                    disabled={isEnhancing || localIngredients.length === 0}
+                    className="flex items-center gap-1 font-label-sm text-[11px] text-primary hover:underline transition-colors disabled:opacity-50"
+                  >
+                    <span className="material-symbols-outlined text-[14px]">auto_awesome</span>
+                    {isEnhancing ? 'Standardizing…' : 'AI Standardize'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={resetToRaw}
+                    className="font-label-sm text-[11px] text-on-surface-variant hover:text-primary transition-colors"
+                  >
+                    Reset to raw
+                  </button>
+                </div>
               </div>
 
               {/* Hint */}

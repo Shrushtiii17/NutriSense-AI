@@ -116,22 +116,21 @@ for (const entry of synonymsList) {
 
 export function normalizeIngredient(rawText: string): { canonical: string; isMatched: boolean } {
   const cleaned = cleanTerm(rawText);
+
   if (!cleaned) {
     return { canonical: 'unknown', isMatched: false };
   }
 
-  // 1. Direct exact lookup
   if (synonymLookup.has(cleaned)) {
     return { canonical: synonymLookup.get(cleaned)!, isMatched: true };
   }
 
-  // 2. Substring matching against known canonical / synonym terms
-  // e.g. "Contains Wheat Flour 20%" matches "Wheat Flour"
   let bestMatch: string | null = null;
   let bestMatchLen = 0;
+  const paddedCleaned = ` ${cleaned} `;
 
   for (const [key, canonical] of synonymLookup.entries()) {
-    if (key.length >= 3 && cleaned.includes(key)) {
+    if (key.length >= 3 && paddedCleaned.includes(` ${key} `)) {
       if (key.length > bestMatchLen) {
         bestMatch = canonical;
         bestMatchLen = key.length;
@@ -180,13 +179,22 @@ export function runRuleEngine(
   let ocrConfidenceCount = 0;
 
   // Flatten nested IngredientItem children if any
-  const flatItems: { original: string; confidence?: number | null }[] = [];
+  const flatItems: {
+    original: string;
+    confidence?: number | null;
+    canonicalName?: string;
+  }[] = [];
+
   function collectItems(items: (IngredientItem | string)[]) {
     for (const it of items) {
       if (typeof it === 'string') {
         flatItems.push({ original: it, confidence: null });
       } else {
-        flatItems.push({ original: it.name, confidence: it.confidence });
+        flatItems.push({
+          original: it.name,
+          confidence: it.confidence,
+          canonicalName: it.canonicalName,
+        });
         if (it.children && it.children.length > 0) {
           collectItems(it.children);
         }
@@ -200,7 +208,21 @@ export function runRuleEngine(
     const originalText = item.original.trim();
     if (!originalText) continue;
 
-    const { canonical, isMatched } = normalizeIngredient(originalText);
+    let canonical: string;
+    let isMatched: boolean;
+
+    if (item.canonicalName && item.canonicalName !== 'unknown') {
+      canonical = item.canonicalName;
+      isMatched = true;
+    } else if (item.canonicalName === 'unknown') {
+      canonical = 'unknown';
+      isMatched = false;
+    } else {
+      const norm = normalizeIngredient(originalText);
+      canonical = norm.canonical;
+      isMatched = norm.isMatched;
+    }
+
     synonymMap[originalText] = canonical;
 
     if (isMatched) {
